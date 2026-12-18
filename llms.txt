@@ -1,0 +1,21 @@
+# University Barbershop
+
+> Family-owned barbershop in Fairfax, Virginia. Walk-ins welcome.
+
+- Address: 3216 Old Pickett Rd, Fairfax, VA 22031
+- Phone (call or text to book): (202) 766-4534
+- Hours: open daily, 10 AM to 8 PM
+- Google Maps: https://maps.google.com/?cid=1247475199414315
+- Instagram: https://instagram.com/university_barber
+
+## Prices
+- Hair Cut: $35
+- Beard Trim and Line Up with Hot Towel: $40
+- Hair Cut with Beard Trim and Line Up: $57
+- Eyebrow Trim and Line Up: $15
+- Shampoo and Blow Dry: $20
+- Facial Wax (by appointment): $25
+- Hair Color or Beard Color: call for pricing
+- Facial: $40
+- Back Facial: $75
+- One and Done: $80

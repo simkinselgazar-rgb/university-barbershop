@@ -5,20 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content="University Barbershop in Fairfax, VA. Haircuts, fades, beard trims and hot towel service. Walk-ins welcome. Open daily 10 AM to 8 PM. Call (202) 766-4534." />
-    <meta name="robots" content="index, follow" />
     <meta name="geo.region" content="US-VA" />
     <meta name="geo.placename" content="Fairfax, Virginia" />
     <meta name="geo.position" content="38.86366;-77.27439" />
     <meta name="ICBM" content="38.86366, -77.27439" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="University Barbershop" />
-    <meta property="og:title" content="University Barbershop, Barbershop in Fairfax, VA" />
-    <meta property="og:description" content="Haircuts, fades, beard trims, hot towel service, color and facials in Fairfax, VA. Open daily 10 AM to 8 PM. Call or text (202) 766-4534." />
-    <meta property="og:image" content="/img/inside-barber-chairs-mirrors-and-styling-stations.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="University Barbershop, Barbershop in Fairfax, VA" />
-    <meta name="twitter:description" content="Haircuts, fades, beard trims and hot towel service in Fairfax, VA. Open daily 10 AM to 8 PM. Call or text (202) 766-4534." />
-    <meta name="twitter:image" content="/img/inside-barber-chairs-mirrors-and-styling-stations.jpg" />
+    <link rel="preload" as="image" href="/img/inside-barber-chairs-mirrors-and-styling-stations.webp" type="image/webp" fetchpriority="high">
     <link rel="canonical" href="https://university-barbershop.com/">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
@@ -37,7 +28,8 @@
   "telephone": "+1-202-766-4534",
   "sameAs": [
     "https://www.instagram.com/university_barber",
-    "https://www.facebook.com/108986630923907"
+    "https://www.facebook.com/108986630923907",
+    "https://maps.google.com/?cid=18049559095875006231"
   ],
   "priceRange": "$15 to $80",
   "address": {
@@ -69,7 +61,7 @@
   },
   "@id": "https://university-barbershop.com/#shop",
   "url": "https://university-barbershop.com/",
-  "hasMap": "https://maps.google.com/?cid=1247475199414315",
+  "hasMap": "https://maps.google.com/?cid=18049559095875006231",
   "makesOffer": [
     {
       "@type": "Offer",
@@ -167,7 +159,9 @@
     <title>University Barbershop | Barber in Fairfax, VA</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Barlow:wght@400;500;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
     <style>
       :root {
         --bg: #faf6ee;
@@ -264,7 +258,7 @@
       }
       .hero::before {
         content: ""; position: absolute; inset: 0; z-index: -2;
-        background: url("/img/inside-barber-chairs-mirrors-and-styling-stations.jpg") center 38% / cover no-repeat;
+        background: url("/img/inside-barber-chairs-mirrors-and-styling-stations.webp") center 38% / cover no-repeat;
       }
       .hero::after {
         content: ""; position: absolute; inset: 0; z-index: -1;
@@ -492,6 +486,7 @@
         html { scroll-behavior: auto; }
         .btn { transition: none; }
       }
+          .h1-eyebrow { display: block; font-family: "Barlow", system-ui, sans-serif; text-transform: uppercase; margin-bottom: 0.6rem; }
     </style>
   </head>
   <body>
@@ -516,8 +511,7 @@
       <!-- Hero -->
       <section class="hero">
         <div class="wrap">
-          <p class="estd">Fairfax, Virginia · Family Owned</p>
-          <h1>University <em>Barbershop</em></h1>
+          <h1><span class="estd h1-eyebrow">Barber in Fairfax, VA · Family Owned</span>University <em>Barbershop</em></h1>
           <p class="lede">Sharp cuts, clean lines and old-school care, a tailored look, every single time.</p>
           <div class="hero-ctas">
             <a class="btn btn-primary" href="#book">Book an Appointment</a>
@@ -708,9 +702,9 @@
             <p>University Barbershop is a family shop run by two brothers who grew up knowing they wanted to change how people feel about their hair. No rushing, no guessing, just patience, attention to detail, and a look that's genuinely tailored to you.</p>
             <p>Come see us today, and give us the opportunity to elevate your look.</p>
             <ul class="story-points">
-              <li><span class="tick">, </span> Family-owned and run by two brothers</li>
-              <li><span class="tick">, </span> Hot towel service and classic straight-razor finishing</li>
-              <li><span class="tick">, </span> Open seven days a week, walk-ins welcome</li>
+              <li><span class="tick" aria-hidden="true">&#10003;</span> Family-owned and run by two brothers</li>
+              <li><span class="tick" aria-hidden="true">&#10003;</span> Hot towel service and classic straight-razor finishing</li>
+              <li><span class="tick" aria-hidden="true">&#10003;</span> Open seven days a week, walk-ins welcome</li>
             </ul>
           </div>
         </div>

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="University Barbershop in Fairfax, VA. Haircuts, fades, beard trims and hot towel service. Walk-ins welcome. Open daily 10 AM to 8 PM. Call (202) 766-4534." />
+    <meta name="description" content="University Barbershop in Fairfax, VA. Haircuts, fades, beard trims and hot towel service. Walk-ins welcome. Open 7 days, 10 AM to 8 PM (Sunday to 7:30 PM). Call (202) 766-4534." />
     <meta name="geo.region" content="US-VA" />
     <meta name="geo.placename" content="Fairfax, Virginia" />
     <meta name="geo.position" content="38.86366;-77.27439" />
@@ -15,7 +15,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="University Barbershop">
     <meta property="og:title" content="University Barbershop | Barber in Fairfax, VA">
-    <meta property="og:description" content="Haircuts, fades, beard trims and hot towel service in Fairfax, VA. Walk-ins welcome. Open daily 10 AM to 8 PM.">
+    <meta property="og:description" content="Haircuts, fades, beard trims and hot towel service in Fairfax, VA. Walk-ins welcome. Open 7 days, 10 AM to 8 PM (Sunday to 7:30 PM).">
     <meta property="og:url" content="https://university-barbershop.com/">
     <meta property="og:image" content="https://university-barbershop.com/img/inside-barber-chairs-mirrors-and-styling-stations.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -45,20 +45,7 @@
     "latitude": 38.86366,
     "longitude": -77.27439
   },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday"
-    ],
-    "opens": "10:00",
-    "closes": "20:00"
-  },
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "20:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "19:30"}],
   "@id": "https://university-barbershop.com/#shop",
   "url": "https://university-barbershop.com/",
   "hasMap": "https://maps.google.com/?cid=18049559095875006231",
@@ -521,7 +508,7 @@
             <a class="btn btn-ghost-light" href="#visit">Get Directions</a>
           </div>
           <div>
-            <span class="status-pill"><span class="status-dot" id="statusDot"></span><span id="statusText">Open daily 10:00 AM to 8:00 PM</span></span>
+            <span class="status-pill"><span class="status-dot" id="statusDot"></span><span id="statusText">Open 7 days. Sunday until 7:30 PM</span></span>
           </div>
           <div class="hero-social">
             <span class="social-label">Follow us</span>
@@ -608,7 +595,7 @@
             <span class="stripe" aria-hidden="true"></span>
             <div class="wi-text">
               <strong>No appointment? No problem, just walk in!</strong>
-              <p>Walk-ins are always welcome at University Barbershop. No booking, no call, simply come by any time during opening hours and we'll get you in a chair. Open daily 10:00 AM to 8:00 PM.</p>
+              <p>Walk-ins are always welcome at University Barbershop. No booking, no call, simply come by any time during opening hours and we'll get you in a chair. Open 7 days: 10:00 AM to 8:00 PM, Sunday until 7:30 PM.</p>
             </div>
             <a class="btn btn-outline" href="#visit">Plan Your Visit</a>
           </div>
@@ -677,7 +664,7 @@
                   <a class="btn btn-primary" href="tel:+12027664534">Call or Text (202) 766-4534</a>
                   <a class="btn btn-ghost-light" href="sms:+12027664534">Text Us</a>
                 </div>
-                <p style="margin:0.9rem 0 0;font-size:0.92rem;">Open every day, 10:00 AM to 8:00 PM. Walk-ins always welcome.</p>
+                <p style="margin:0.9rem 0 0;font-size:0.92rem;">Open every day, 10:00 AM to 8:00 PM. Sunday until 7:30 PM. Walk-ins always welcome.</p>
               </div>
               <div class="qr-card">
                 <img src="/img/qr-university-barbershop.png" alt="QR code that opens university-barbershop.com" width="444" height="444" loading="lazy" />
@@ -761,7 +748,7 @@
               </div>
               <div class="visit-block">
                 <h3>Opening Hours</h3>
-                <p id="visitStatus" style="font-weight:600;">Open daily 10:00 AM to 8:00 PM</p>
+                <p id="visitStatus" style="font-weight:600;">Open 7 days a week</p>
                 <table class="hours-table" id="hoursTable" aria-label="Opening hours">
                   <tr data-day="1"><td>Monday</td><td>10:00 AM to 8:00 PM</td></tr>
                   <tr data-day="2"><td>Tuesday</td><td>10:00 AM to 8:00 PM</td></tr>
@@ -769,7 +756,7 @@
                   <tr data-day="4"><td>Thursday</td><td>10:00 AM to 8:00 PM</td></tr>
                   <tr data-day="5"><td>Friday</td><td>10:00 AM to 8:00 PM</td></tr>
                   <tr data-day="6"><td>Saturday</td><td>10:00 AM to 8:00 PM</td></tr>
-                  <tr data-day="0"><td>Sunday</td><td>10:00 AM to 8:00 PM</td></tr>
+                  <tr data-day="0"><td>Sunday</td><td>10:00 AM to 7:30 PM</td></tr>
                 </table>
               </div>
               <div class="visit-block">
@@ -835,18 +822,20 @@
       (function () {
         "use strict";
 
-        /* ---------- Open / closed status (shop hours: 10 AM to 8 PM daily, America/New_York) ---------- */
-        var SHOP = { openHour: 10, closeHour: 20 };
+        /* ---------- Open / closed status (shop hours: 10 AM to 8 PM, Sunday to 7:30 PM, America/New_York) ---------- */
+        var SHOP = { openHour: 10, closeHour: 20, sundayCloseMins: 19 * 60 + 30 };
         function shopNow() {
           return new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
         }
         function updateStatus() {
           var now = shopNow();
           var mins = now.getHours() * 60 + now.getMinutes();
-          var isOpen = mins >= SHOP.openHour * 60 && mins < SHOP.closeHour * 60;
+          var closeMins = now.getDay() === 0 ? SHOP.sundayCloseMins : SHOP.closeHour * 60;
+          var closeLabel = now.getDay() === 0 ? "7:30 PM" : "8:00 PM";
+          var isOpen = mins >= SHOP.openHour * 60 && mins < closeMins;
           var text, dotClass;
           if (isOpen) {
-            text = "Open now · closes 8:00 PM today";
+            text = "Open now · closes " + closeLabel + " today";
             dotClass = "open";
           } else if (mins < SHOP.openHour * 60) {
             text = "Closed · opens 10:00 AM today";
@@ -863,7 +852,7 @@
           }
           var visit = document.getElementById("visitStatus");
           if (visit) {
-            visit.textContent = (isOpen ? "Open now · " : "Currently closed · ") + "Hours today: 10:00 AM to 8:00 PM";
+            visit.textContent = (isOpen ? "Open now · " : "Currently closed · ") + "Hours today: 10:00 AM to " + closeLabel;
           }
           var rows = document.querySelectorAll("#hoursTable tr");
           var today = now.getDay();
